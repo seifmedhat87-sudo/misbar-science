@@ -1,10 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="سمكة القرش.">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="سمكة قرش: هيكل غضروفي وخياشيم وزعنفة ظهرية وذيل غير متماثل.">
 <rect width="560" height="380" fill="#ffffff"/>
-<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">سمكة القرش.</text>
-<path d="M120 210 q60 -90 170 -80 q80 8 120 60 q30 40 -10 60 q-60 26 -160 20 q-90 -6 -120 -60 z" fill="#1E40AF" opacity="0.12" stroke="#1E40AF" stroke-width="2.5"/>
-<circle cx="410" cy="185" r="6" fill="#0f172a"/>
-<path d="M300 150 l40 -40 l10 44 z" fill="#F59E0B" opacity="0.6"/>
-<path d="M300 230 l40 40 l10 -44 z" fill="#F59E0B" opacity="0.6"/>
-<text x="280" y="300" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">سمكة القرش</text>
-<text x="280" y="322" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">هيكل غضروفي</text>
+<path d="M472 202 C444 176 384 164 304 166 C232 168 172 182 140 194 C170 214 232 232 304 236 C384 240 444 228 472 202 Z" fill="#BAE6FD" stroke="#0369A1" stroke-width="2.5"/>
+<path d="M140 194 L56 126 L96 194 L70 214 Z" fill="#BAE6FD" stroke="#0369A1" stroke-width="2.5"/>
+<path d="M300 168 L330 116 L358 165 Z" fill="#BAE6FD" stroke="#0369A1" stroke-width="2.5"/>
+<path d="M332 230 L300 272 L368 246 Z" fill="#BAE6FD" stroke="#0369A1" stroke-width="2.5"/>
+<path d="M404 176 L404 224 M414 180 L414 220 M424 184 L424 216 M434 188 L434 212 M444 192 L444 208" stroke="#0369A1" stroke-width="1.8"/>
+<path d="M150 196 C230 190 330 190 440 198" fill="none" stroke="#0369A1" stroke-width="1.6" stroke-dasharray="6 5"/>
+<circle cx="458" cy="194" r="3.4" fill="#0f172a"/>
+<text x="540" y="66" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الهيكل الغضروفي</text>
+<path d="M470 72 L392 150" stroke="#B45309" stroke-width="1.8" fill="none"/>
+<circle cx="390" cy="152" r="3" fill="#B45309"/>
+<text x="540" y="300" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الخياشيم</text>
+<path d="M452 294 L430 228" stroke="#B45309" stroke-width="1.8" fill="none"/>
+<circle cx="429" cy="225" r="3" fill="#B45309"/>
 </svg>

@@ -1,10 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="صورة لبيئة استوائية رطبة توضح ارتفاع الرطوبة وكثافة الغطاء النباتي."><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker></defs>
-<rect width="560" height="380" fill="white"/>
-<text x="536" y="24" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">صورة لبيئة استوائية رطبة توضح ارتفاع الرطوبة وكثافة</text>
-<text x="536" y="43" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">الغطاء النباتي.</text>
-<line x1="16" y1="49" x2="544" y2="49" stroke="#e2e8f0"/>
-<rect x="70" y="92" width="420" height="52" rx="6" fill="#1E40AF" opacity="0.14" stroke="#1E40AF" stroke-width="1.6"/>
-<text x="280" y="122.0" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">بيئة استوائية رطبة</text>
-<rect x="70" y="152" width="420" height="52" rx="6" fill="#F59E0B" opacity="0.14" stroke="#F59E0B" stroke-width="1.6"/>
-<text x="280" y="182.0" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">رطوبة مرتفعة وغابات كثيفة</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="بيئة استوائية رطبة: غابة كثيفة وضباب وماء.">
+<rect width="560" height="380" fill="#ECFDF5"/>
+<circle cx="118" cy="222" r="56" fill="#15803D" opacity="0.5"/>
+<circle cx="188" cy="204" r="44" fill="#166534" opacity="0.5"/>
+<circle cx="258" cy="230" r="52" fill="#15803D" opacity="0.45"/>
+<circle cx="330" cy="202" r="42" fill="#166534" opacity="0.5"/>
+<circle cx="398" cy="228" r="54" fill="#15803D" opacity="0.45"/>
+<circle cx="464" cy="206" r="40" fill="#166534" opacity="0.5"/>
+<circle cx="90" cy="286" r="40" fill="#14532D" opacity="0.45"/>
+<circle cx="176" cy="296" r="44" fill="#14532D" opacity="0.4"/>
+<circle cx="272" cy="292" r="42" fill="#14532D" opacity="0.45"/>
+<circle cx="368" cy="298" r="44" fill="#14532D" opacity="0.4"/>
+<circle cx="462" cy="290" r="40" fill="#14532D" opacity="0.45"/>
+<path d="M118 274 L118 380 M258 278 L258 380 M398 276 L398 380 M464 246 L464 380 M90 320 L90 380" stroke="#6B4F2A" stroke-width="7"/>
+<ellipse cx="280" cy="262" rx="240" ry="16" fill="#ffffff" opacity="0.45"/>
+<ellipse cx="250" cy="300" rx="220" ry="14" fill="#ffffff" opacity="0.3"/>
+<rect x="0" y="336" width="560" height="44" fill="#7DD3FC" opacity="0.55"/>
+<path d="M0 344 C60 338 110 350 170 344 C230 338 290 350 350 344 C410 338 480 350 560 344" fill="none" stroke="#0369A1" stroke-width="1.6" opacity="0.6"/>
 </svg>

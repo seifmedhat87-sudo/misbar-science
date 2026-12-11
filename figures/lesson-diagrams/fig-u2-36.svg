@@ -1,21 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="ورقتان، إحداهما في رطوبة عالية والأخرى في رطوبة منخفضة، مع تفصيل لثغر الورقة وانتشار جزيئات الماء إلى الغلاف الجوي المحيط."><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker></defs>
-<rect width="560" height="380" fill="white"/>
-<text x="536" y="24" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">ورقتان، إحداهما في رطوبة عالية والأخرى في رطوبة</text>
-<text x="536" y="43" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">منخفضة، مع تفصيل لثغر الورقة وانتشار جزيئات الماء</text>
-<text x="536" y="62" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">إلى الغلاف الجوي المحيط.</text>
-<line x1="16" y1="68" x2="544" y2="68" stroke="#e2e8f0"/>
-<rect x="60" y="108" width="134" height="150" rx="8" fill="#f8fafc" stroke="#1E40AF" stroke-width="2"/>
-<circle cx="127" cy="183" r="26" fill="none" stroke="#F59E0B" stroke-width="2"/>
-<path d="M101,183 h52" stroke="#F59E0B" stroke-width="2"/>
-<text x="127" y="282" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">رطوبة عالية: نتح</text>
-<text x="127" y="299" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">أقل</text>
-<rect x="206" y="108" width="134" height="150" rx="8" fill="#f8fafc" stroke="#1E40AF" stroke-width="2"/>
-<circle cx="273" cy="183" r="26" fill="none" stroke="#F59E0B" stroke-width="2"/>
-<path d="M247,183 h52" stroke="#F59E0B" stroke-width="2"/>
-<text x="273" y="282" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">رطوبة منخفضة: نتح</text>
-<text x="273" y="299" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">أعلى</text>
-<rect x="352" y="108" width="134" height="150" rx="8" fill="#f8fafc" stroke="#1E40AF" stroke-width="2"/>
-<circle cx="419" cy="183" r="26" fill="none" stroke="#F59E0B" stroke-width="2"/>
-<path d="M393,183 h52" stroke="#F59E0B" stroke-width="2"/>
-<text x="419" y="282" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">ثغر الورقة</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="تأثير الرطوبة على النبات: ورقة في هواء رطب وورقة في هواء جاف، وجزيئات بخار الماء تخرج من الثغر.">
+<rect width="560" height="380" fill="#ffffff"/>
+<path d="M96 150 C150 130 200 150 208 196 C160 214 112 200 96 150 Z" fill="#86EFAC" stroke="#15803D" stroke-width="2"/>
+<path d="M96 150 C120 170 150 184 190 196" fill="none" stroke="#15803D" stroke-width="1.6"/>
+<circle cx="132" cy="108" r="3.2" fill="#0369A1"/><circle cx="158" cy="96" r="3.2" fill="#0369A1"/><circle cx="186" cy="112" r="3.2" fill="#0369A1"/>
+<text x="152" y="70" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">رطوبة عالية</text>
+<path d="M340 150 C394 130 444 150 452 196 C404 214 356 200 340 150 Z" fill="#86EFAC" stroke="#15803D" stroke-width="2"/>
+<path d="M340 150 C364 170 394 184 434 196" fill="none" stroke="#15803D" stroke-width="1.6"/>
+<circle cx="380" cy="106" r="3.2" fill="#0369A1"/><circle cx="404" cy="92" r="3.2" fill="#0369A1"/><circle cx="428" cy="78" r="3.2" fill="#0369A1"/><circle cx="452" cy="100" r="3.2" fill="#0369A1"/><circle cx="470" cy="126" r="3.2" fill="#0369A1"/><circle cx="416" cy="120" r="3.2" fill="#0369A1"/>
+<path d="M404 140 L404 112 M404 112 L398 120 M404 112 L410 120" stroke="#0369A1" stroke-width="1.8" fill="none"/>
+<path d="M424 148 L438 122 M438 122 L432 130 M438 122 L444 128" stroke="#0369A1" stroke-width="1.8" fill="none"/>
+<text x="396" y="70" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">رطوبة منخفضة</text>
+<circle cx="282" cy="214" r="3.2" fill="#0369A1"/><circle cx="304" cy="206" r="3.2" fill="#0369A1"/><circle cx="322" cy="220" r="3.2" fill="#0369A1"/><path d="M300 244 L302 214" stroke="#B45309" stroke-width="1.6" fill="none"/><text x="300" y="262" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">جزيئات بخار الماء في الهواء</text>
+<rect x="210" y="270" width="140" height="76" rx="10" fill="#F0FDF4" stroke="#15803D" stroke-width="1.6"/>
+<path d="M232 346 C232 316 250 296 280 296 C310 296 328 316 328 346" fill="none" stroke="#15803D" stroke-width="2"/>
+<path d="M258 340 C258 320 268 308 280 308 C292 308 302 320 302 340" fill="#86EFAC" stroke="#15803D" stroke-width="1.6"/>
+<path d="M280 300 L280 268" stroke="#0369A1" stroke-width="1.8"/>
+<text x="280" y="262" direction="ltr" font-family="Cairo, sans-serif" font-size="12" fill="#0369A1" text-anchor="middle">H2O</text>
 </svg>

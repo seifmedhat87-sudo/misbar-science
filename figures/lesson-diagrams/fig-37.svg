@@ -1,18 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="كائنات وحيدة الخلية (أميبا، براميسيوم، يوجلينا) يظهر فيها تركيب الفجوة المنقبضة.">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="كائنات وحيدة الخلية: أميبا وبراميسيوم ويوجلينا، وفي كل منها فجوة منقبضة.">
 <rect width="560" height="380" fill="#ffffff"/>
-<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">كائنات وحيدة الخلية (أميبا، براميسيوم، يوجلينا) يظهر فيها</text>
-<text x="536" y="40" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">تركيب الفجوة المنقبضة.</text>
-<ellipse cx="130" cy="190" rx="52" ry="40" fill="#1E40AF" opacity="0.10" stroke="#1E40AF" stroke-width="2"/>
-<text x="130" y="275" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">أميبا</text>
-<ellipse cx="280" cy="190" rx="58" ry="34" fill="#1E40AF" opacity="0.10" stroke="#1E40AF" stroke-width="2"/>
-<path d="M222 190 q58 -30 116 0 q-58 30 -116 0" fill="none" stroke="#1E40AF" stroke-width="1.4" opacity="0.6"/>
-<text x="280" y="275" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">براميسيوم</text>
-<ellipse cx="432" cy="190" rx="46" ry="30" fill="#1E40AF" opacity="0.10" stroke="#1E40AF" stroke-width="2"/>
-<path d="M478 190 q26 -22 30 -4 q-6 18 -30 4" fill="#F59E0B" opacity="0.35" stroke="#F59E0B" stroke-width="1.6"/>
-<text x="432" y="275" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">يوجلينا</text>
-<circle cx="110" cy="182" r="8" fill="#93c5fd" opacity="0.9" stroke="#1E40AF" stroke-width="1.2"/>
-<circle cx="300" cy="182" r="8" fill="#93c5fd" opacity="0.9" stroke="#1E40AF" stroke-width="1.2"/>
-<circle cx="452" cy="182" r="8" fill="#93c5fd" opacity="0.9" stroke="#1E40AF" stroke-width="1.2"/>
-<text x="280" y="320" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">الفجوة المنقبضة</text>
-<line x1="280" y1="312" x2="292" y2="196" stroke="#0f172a" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M110 118 C132 116 144 132 142 148 C154 152 160 168 150 180 C154 196 138 212 122 208 C116 222 96 224 88 212 C70 216 58 198 66 184 C54 172 62 152 78 150 C82 132 96 116 110 118 Z" fill="#BAE6FD" stroke="#0369A1" stroke-width="2.2"/>
+<ellipse cx="104" cy="170" rx="14" ry="11" fill="#ffffff" stroke="#0369A1" stroke-width="2"/>
+<circle cx="130" cy="192" r="7" fill="#ffffff" stroke="#B45309" stroke-width="2"/>
+<path d="M280 126 C302 126 314 148 314 172 C314 198 300 218 280 218 C260 218 246 198 246 172 C246 148 258 126 280 126 Z" fill="#BAE6FD" stroke="#0369A1" stroke-width="2.2"/>
+<path d="M280 118 L280 126 M268 120 L270 128 M292 120 L290 128 M258 132 L264 138 M302 132 L296 138 M252 148 L260 150 M308 148 L300 150 M250 196 L260 194 M310 196 L300 194 M258 210 L264 204 M302 210 L296 204" stroke="#0369A1" stroke-width="1.4"/>
+<ellipse cx="282" cy="170" rx="17" ry="9" fill="#ffffff" stroke="#0369A1" stroke-width="2"/>
+<circle cx="280" cy="136" r="6" fill="#ffffff" stroke="#B45309" stroke-width="2"/>
+<path d="M452 128 C468 138 472 160 468 182 C464 202 454 214 448 214 C442 214 432 202 430 182 C426 160 436 138 452 128 Z" fill="#BAE6FD" stroke="#0369A1" stroke-width="2.2"/>
+<path d="M452 128 C444 108 428 96 412 94" fill="none" stroke="#0369A1" stroke-width="1.8"/>
+<ellipse cx="446" cy="168" rx="7" ry="10" fill="#86EFAC" stroke="#15803D" stroke-width="1.4"/>
+<ellipse cx="456" cy="188" rx="6" ry="9" fill="#86EFAC" stroke="#15803D" stroke-width="1.4"/>
+<circle cx="452" cy="146" r="5" fill="#ffffff" stroke="#B45309" stroke-width="2"/>
+<text x="110" y="84" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">فجوة منقبضة</text>
+<path d="M122 90 L128 182" stroke="#B45309" stroke-width="1.6" fill="none"/>
+<text x="280" y="84" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">فجوة منقبضة</text>
+<path d="M280 90 L280 126" stroke="#B45309" stroke-width="1.6" fill="none"/>
+<text x="452" y="84" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">فجوة منقبضة</text>
+<path d="M452 90 L452 138" stroke="#B45309" stroke-width="1.6" fill="none"/>
+<text x="110" y="288" direction="rtl" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">أميبا</text>
+<text x="280" y="288" direction="rtl" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">براميسيوم</text>
+<text x="452" y="288" direction="rtl" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">يوجلينا</text>
+<circle cx="110" cy="312" r="11" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+<text x="110" y="317" direction="ltr" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">1</text>
+<circle cx="280" cy="312" r="11" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+<text x="280" y="317" direction="ltr" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">2</text>
+<circle cx="452" cy="312" r="11" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+<text x="452" y="317" direction="ltr" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">3</text>
 </svg>
