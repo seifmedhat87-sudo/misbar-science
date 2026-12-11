@@ -64,7 +64,7 @@ export default function HomePage() {
                 ].map((s) => (
                   <div key={s.label}>
                     <dt className="num font-display text-[22px] font-extrabold leading-none text-foreground">{s.n}</dt>
-                    <dd className="mt-1 text-[11.5px] font-semibold text-muted-foreground">{s.label}</dd>
+                    <dd className="mt-1 text-[12px] font-semibold text-muted-foreground">{s.label}</dd>
                   </div>
                 ))}
               </dl>
@@ -80,15 +80,15 @@ export default function HomePage() {
                   className="h-auto w-full rounded-lg"
                 />
                 <div className="mt-2 flex items-center justify-between px-1 pb-0.5">
-                  <span className="num text-[11.5px] font-semibold text-muted-foreground">الشكل 1-1 · ص5</span>
-                  <span className="flex items-center gap-1.5 text-[11.5px] font-bold text-primary">
+                  <span className="num text-[12px] font-semibold text-muted-foreground">الشكل 1-1 · ص5</span>
+                  <span className="flex items-center gap-1.5 text-[12px] font-bold text-primary">
                     <Mic className="h-3.5 w-3.5" /> سبورة مسموعة
                   </span>
                 </div>
               </div>
               <div className="absolute -bottom-6 left-1 rotate-[2deg] rounded-2xl border border-border bg-card px-3.5 py-2 shadow-lift">
                 <span className="num text-[14px] font-extrabold text-foreground">{stats.audioClips}</span>{' '}
-                <span className="text-[11.5px] font-semibold text-muted-foreground">مقطعًا مرسومًا بالصوت</span>
+                <span className="text-[12px] font-semibold text-muted-foreground">مقطعًا مرسومًا بالصوت</span>
               </div>
             </div>
           </div>
@@ -112,7 +112,7 @@ export default function HomePage() {
         <LessonGrid lessons={cards} />
       </section>
 
-      <section className="border-y border-border bg-[#fbf9f1]">
+      <section className="border-y border-border bg-[#f7f9f2]">
         <div className="mx-auto max-w-page px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
           <span className="eyebrow">قِس نفسك</span>
           <h2 className="mt-1 font-display text-[24px] font-extrabold tracking-tight text-foreground sm:text-[28px]">
@@ -130,7 +130,7 @@ export default function HomePage() {
               <p className="text-[12.5px] leading-6 text-muted-foreground">
                 40 سؤالًا تغطي الوحدة كلها، موضوعي ومقالي قصير وحسابي، مع تصحيح وشرح لكل سؤال.
               </p>
-              <span className="num mt-auto pt-2 text-[11.5px] font-semibold text-primary">45 دقيقة · 40 درجة</span>
+              <span className="num mt-auto pt-2 text-[12px] font-semibold text-primary">45 دقيقة · 40 درجة</span>
             </Link>
 
             <Link
@@ -144,7 +144,7 @@ export default function HomePage() {
               <p className="text-[12.5px] leading-6 text-muted-foreground">
                 نفس نمط الاختبار الشامل بترتيب مختلف، والتصحيح بعد التسليم فقط — كالامتحان الحقيقي.
               </p>
-              <span className="num mt-auto pt-2 text-[11.5px] font-semibold text-accent">45 دقيقة · 40 درجة</span>
+              <span className="num mt-auto pt-2 text-[12px] font-semibold text-accent">45 دقيقة · 40 درجة</span>
             </Link>
 
             <Link
@@ -158,7 +158,7 @@ export default function HomePage() {
               <p className="text-[12.5px] leading-6 text-muted-foreground">
                 53 اختبارًا قصيرًا للأقسام و10 اختبارات للدروس، تغذية راجعة فورية بعد كل سؤال.
               </p>
-              <span className="num mt-auto pt-2 text-[11.5px] font-semibold text-primary">63 اختبارًا</span>
+              <span className="num mt-auto pt-2 text-[12px] font-semibold text-primary">63 اختبارًا</span>
             </Link>
           </div>
         </div>
@@ -166,10 +166,10 @@ export default function HomePage() {
 
       <footer className="mx-auto max-w-page px-4 py-10 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-3 border-t border-border pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="max-w-xl text-[11.5px] leading-6 text-muted-foreground">
+          <p className="max-w-xl text-[12px] leading-6 text-muted-foreground">
             {unit.source} — الوحدة الأولى «{unit.title}». كل سؤال وشرح مبنيّ على نص الكتاب مع الإشارة إلى الصفحة المطبوعة.
           </p>
-          <span className="flex items-center gap-1.5 text-[11.5px] font-semibold text-muted-foreground">
+          <span className="flex items-center gap-1.5 text-[12px] font-semibold text-muted-foreground">
             <Sparkles className="h-3.5 w-3.5 text-accent" /> مِسبار · العلوم المتكاملة
           </span>
         </div>

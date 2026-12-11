@@ -43,7 +43,7 @@ export function LessonGrid({ lessons }: { lessons: LessonCardData[] }) {
 
             <div className="min-w-0 flex-1">
               <h3 className="line-clamp-2 font-display text-[15.5px] font-bold leading-6 text-foreground">{lesson.title}</h3>
-              <div className="mt-1 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[11px] text-muted-foreground">
+              <div className="mt-1 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[12px] text-muted-foreground">
                 <span className="num whitespace-nowrap">{lesson.sections.length} أقسام</span>
                 <span className="opacity-40">·</span>
                 <span className="num whitespace-nowrap">{lesson.minutes} د</span>
@@ -52,7 +52,7 @@ export function LessonGrid({ lessons }: { lessons: LessonCardData[] }) {
               </div>
               <div className="mt-2 flex items-center gap-2">
                 <Progress value={pct} height={4} className="max-w-[160px]" tone={c.complete ? 'ok' : 'primary'} />
-                <span className="num text-[10.5px] font-semibold text-muted-foreground">{pct}%</span>
+                <span className="num text-[12px] font-semibold text-muted-foreground">{pct}%</span>
               </div>
             </div>
 

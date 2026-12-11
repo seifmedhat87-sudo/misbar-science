@@ -35,7 +35,7 @@ export function SiteShell({ lessons, children }: { lessons: ShellLesson[]; child
 
   return (
     <div className="min-h-dvh lg:flex">
-      <aside className="sticky top-0 hidden h-dvh w-[268px] shrink-0 flex-col border-l border-border bg-[#fbf9f1] px-5 py-6 lg:flex">
+      <aside className="sticky top-0 hidden h-dvh w-[268px] shrink-0 flex-col border-l border-border bg-[#f7f9f2] px-5 py-6 lg:flex">
         <Link href="/" className="rounded-2xl px-1 py-1">
           <Logo />
         </Link>
@@ -75,7 +75,7 @@ export function SiteShell({ lessons, children }: { lessons: ShellLesson[]; child
               <span className="num font-semibold text-foreground">{lessonsDone}</span> دروس مكتملة
             </p>
           </div>
-          <p className="px-1 text-[11.5px] leading-5 text-muted-foreground">
+          <p className="px-1 text-[12px] leading-5 text-muted-foreground">
             العلوم المتكاملة — الصف الأول الثانوي
             <br />
             الفصل الدراسي الأول
@@ -109,7 +109,7 @@ export function SiteShell({ lessons, children }: { lessons: ShellLesson[]; child
                   href={item.href}
                   aria-current={active ? 'page' : undefined}
                   className={cn(
-                    'flex flex-col items-center gap-1 py-2.5 text-[11px] font-semibold transition-colors',
+                    'flex flex-col items-center gap-1 py-2.5 text-[12px] font-semibold transition-colors',
                     active ? 'text-primary' : 'text-muted-foreground',
                   )}
                 >

@@ -38,7 +38,7 @@ export function SectionPlayer({
         >
           {index}
         </span>
-        <h3 className="font-display text-[19px] font-bold text-foreground">{section.title}</h3>
+        <h2 className="font-display text-[19px] font-bold text-foreground">{section.title}</h2>
         <span className="num text-[12.5px] text-muted-foreground">
           ص{section.pageRef} · {section.durationMinutes} د
         </span>
@@ -71,8 +71,8 @@ export function SectionPlayer({
         {section.steps.map((step, i) => (
           <div key={i} className="rounded-xl border border-border bg-card px-3.5 py-3">
             <div className="flex items-center justify-between gap-2">
-              <h4 className="text-[14px] font-bold text-foreground">{step.title}</h4>
-              <span className="num shrink-0 rounded-full bg-muted px-1.5 py-0.5 text-[11px] font-semibold text-muted-foreground">
+              <h3 className="text-[14px] font-bold text-foreground">{step.title}</h3>
+              <span className="num shrink-0 rounded-full bg-muted px-1.5 py-0.5 text-[12px] font-semibold text-muted-foreground">
                 ص{step.pageRef}
               </span>
             </div>
@@ -125,7 +125,7 @@ export function SectionChips({
                 : 'border-border bg-card text-[#4a5a56] hover:border-border-strong',
             )}
           >
-            <span className="num opacity-70">{i + 1}</span>
+            <span className="num">{i + 1}</span>
             <span className="max-w-[170px] truncate">{s.title}</span>
             <ArrowLeft className="h-3 w-3 opacity-40" />
           </Link>

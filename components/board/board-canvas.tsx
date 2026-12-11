@@ -8,7 +8,7 @@ import { cn } from '@/lib/utils'
 const W = 960
 const H = 620
 const INK = '#17282a'
-const ACCENT = '#b9622f'
+const ACCENT = '#a85420'
 
 type Item = { key: string; event: BoardEvent }
 
@@ -48,7 +48,7 @@ function TextBlock({ event, first }: { event: BoardEvent; first: boolean }) {
   const x = event.position?.x ?? 60
   const y = event.position?.y ?? 60
   const len = (event.text ?? '').length
-  const size = first ? 30 : len > 120 ? 16.5 : len > 70 ? 18.5 : 21
+  const size = first ? 33 : len > 120 ? 18.5 : len > 70 ? 20.5 : 23
   const width = Math.min(880, W - x - 40)
   const lines = Math.max(1, Math.ceil(len / (size > 20 ? 46 : 60)))
   const height = Math.max(46, lines * size * 1.6 + 10)
@@ -97,7 +97,7 @@ function CompareCard({ event }: { event: BoardEvent }) {
         {pair.why ? (
           <div
             className="border-t px-3 py-1.5 text-right text-[12.5px] leading-5"
-            style={{ borderColor: 'rgba(23,40,42,.08)', color: '#5b6a66', background: '#fcfbf6' }}
+            style={{ borderColor: 'rgba(23,40,42,.08)', color: '#5b6a66', background: '#fafbf6' }}
             dir="rtl"
           >
             {pair.why}
@@ -123,7 +123,7 @@ function Shape({ event, index }: { event: BoardEvent; index: number }) {
         <foreignObject x={x - 10} y={y + h / 2 - 20} width={w + 20} height={44}>
           <div
             className="board-text flex h-full items-center justify-center text-center font-bold"
-            style={{ fontSize: 17, color: '#243633' }}
+            style={{ fontSize: 19, color: '#243633' }}
           >
             {event.label}
           </div>
@@ -143,7 +143,7 @@ function Arrow({ event, index }: { event: BoardEvent; index: number }) {
       <path d={head} {...strokeProps(index + 1, 0.12)} />
       {event.label ? (
         <foreignObject x={(from.x + to.x) / 2 - 90} y={(from.y + to.y) / 2 - 38} width={180} height={30}>
-          <div className="board-text text-center" style={{ fontSize: 15, color: ACCENT }}>
+          <div className="board-text text-center" style={{ fontSize: 16.5, color: ACCENT }}>
             {event.label}
           </div>
         </foreignObject>

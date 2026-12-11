@@ -62,7 +62,7 @@ export function PracticeDeck({ questions }: { questions: Question[] }) {
             {DIFFICULTY_LABEL[q.difficulty]}
           </Badge>
           <Badge variant="outline">{q.skill}</Badge>
-          <span className="num ms-auto text-[11.5px] text-muted-foreground">ص{q.pageRef}</span>
+          <span className="num ms-auto text-[12px] text-muted-foreground">ص{q.pageRef}</span>
         </div>
 
         <p className="mt-3 text-[16.5px] font-semibold leading-8 text-foreground">{q.question}</p>
@@ -84,7 +84,7 @@ export function PracticeDeck({ questions }: { questions: Question[] }) {
                     show && right && 'border-ok bg-[#eef6f1] text-[#1f4234]',
                     show && picked && !right && 'border-err bg-[#fbeeea] text-[#7c2a1d]',
                     !show && 'border-border hover:border-border-strong hover:bg-muted/50',
-                    show && !right && !picked && 'opacity-70',
+                    show && !right && !picked && 'text-muted-foreground',
                   )}
                 >
                   <span>{opt}</span>

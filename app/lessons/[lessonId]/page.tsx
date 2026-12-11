@@ -151,7 +151,7 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
                   <ul className="mt-3 space-y-2">
                     {summary.mustMemorize.map((item, i) => (
                       <li key={i} className="flex gap-2.5 text-[14px] leading-7 text-[#3d4b47]">
-                        <span className="num mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-soft text-[11px] font-bold text-primary">
+                        <span className="num mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-soft text-[12px] font-bold text-primary">
                           {i + 1}
                         </span>
                         {item}
@@ -182,7 +182,7 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
                     <div key={t.term} className="rounded-xl border border-border bg-card-2 p-3">
                       <div className="flex items-center justify-between gap-2">
                         <h4 className="text-[14px] font-bold text-foreground">{t.term}</h4>
-                        <span className="num shrink-0 text-[11px] text-muted-foreground">ص{t.pageRef}</span>
+                        <span className="num shrink-0 text-[12px] text-muted-foreground">ص{t.pageRef}</span>
                       </div>
                       <p className="mt-1 text-[12.5px] leading-6 text-[#4a5a56]">{t.definition}</p>
                     </div>

@@ -101,7 +101,7 @@ export function ExamRunner({
           <ArrowRight className="h-3.5 w-3.5" /> رجوع
         </Link>
         <div className="surface mt-4 overflow-hidden">
-          <div className="border-b border-border bg-[#fbf9f1] p-6 sm:p-8">
+          <div className="border-b border-border bg-[#f7f9f2] p-6 sm:p-8">
             <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary text-primary-foreground">
               <ClipboardCheck className="h-5 w-5" />
             </span>
@@ -119,7 +119,7 @@ export function ExamRunner({
               <div key={s.label} className="flex flex-col items-center gap-1 py-4">
                 <s.icon className="h-4 w-4 text-muted-foreground" />
                 <span className="num font-display text-[19px] font-extrabold text-foreground">{s.value}</span>
-                <span className="text-[11px] font-semibold text-muted-foreground">{s.label}</span>
+                <span className="text-[12px] font-semibold text-muted-foreground">{s.label}</span>
               </div>
             ))}
           </div>
@@ -181,7 +181,7 @@ export function ExamRunner({
             <p className="truncate text-[12.5px] font-bold text-foreground">{exam.title}</p>
             <div className="mt-1 flex items-center gap-2">
               <Progress value={(answeredCount / questions.length) * 100} height={4} className="max-w-[180px]" />
-              <span className="num text-[11px] text-muted-foreground">
+              <span className="num text-[12px] text-muted-foreground">
                 {answeredCount}/{questions.length}
               </span>
             </div>
@@ -211,7 +211,7 @@ export function ExamRunner({
               onClick={() => setIndex(i)}
               aria-label={`سؤال ${i + 1}`}
               className={cn(
-                'num relative h-8 w-8 shrink-0 rounded-lg border text-[11.5px] font-bold transition-colors',
+                'num relative h-8 w-8 shrink-0 rounded-lg border text-[12px] font-bold transition-colors',
                 i === index && 'border-primary bg-primary text-primary-foreground',
                 i !== index && done && 'border-primary/25 bg-primary-soft text-primary',
                 i !== index && !done && 'border-border bg-card text-muted-foreground',
@@ -231,12 +231,12 @@ export function ExamRunner({
               سؤال <span className="num">{index + 1}</span> من <span className="num">{questions.length}</span>
             </Badge>
             <Badge variant="outline">{QUESTION_TYPE_LABEL[q.type]}</Badge>
-            <span className="num ms-auto text-[11.5px] text-muted-foreground">ص{q.pageRef}</span>
+            <span className="num ms-auto text-[12px] text-muted-foreground">ص{q.pageRef}</span>
             <button
               type="button"
               onClick={() => setFlags((f) => ({ ...f, [q.id]: !f[q.id] }))}
               className={cn(
-                'flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11.5px] font-semibold transition-colors',
+                'flex items-center gap-1 rounded-full border px-2 py-0.5 text-[12px] font-semibold transition-colors',
                 flags[q.id] ? 'border-accent bg-accent-soft text-accent' : 'border-border text-muted-foreground hover:border-border-strong',
               )}
             >
@@ -263,7 +263,7 @@ export function ExamRunner({
                     >
                       <span
                         className={cn(
-                          'num flex h-6 w-6 shrink-0 items-center justify-center rounded-full border text-[11.5px] font-bold',
+                          'num flex h-6 w-6 shrink-0 items-center justify-center rounded-full border text-[12px] font-bold',
                           picked ? 'border-primary bg-primary text-primary-foreground' : 'border-border text-muted-foreground',
                         )}
                       >
@@ -303,7 +303,7 @@ export function ExamRunner({
                   className="w-full resize-y rounded-xl border border-border bg-card-2 px-3.5 py-2.5 text-[14.5px] leading-7 outline-none transition-colors focus:border-primary"
                 />
                 {!isObjective(q) ? (
-                  <p className="text-[11.5px] text-muted-foreground">
+                  <p className="text-[12px] text-muted-foreground">
                     سؤال مقالي — تُقيَّم بمراجعتك للنموذج بعد التسليم.
                   </p>
                 ) : null}

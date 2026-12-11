@@ -32,7 +32,7 @@ export function Flashcards({ cards }: { cards: Flashcard[] }) {
         <span className="max-w-xl font-display text-[19px] font-bold leading-8 text-foreground">
           {flipped ? card.back : card.front}
         </span>
-        <span className="num text-[11.5px] text-muted-foreground">
+        <span className="num text-[12px] text-muted-foreground">
           {flipped ? 'اضغط للعودة للسؤال' : 'اضغط لكشف الإجابة'} · ص{card.pageRef}
         </span>
       </button>

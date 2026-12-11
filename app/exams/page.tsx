@@ -73,7 +73,7 @@ export default function ExamsPage() {
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-[14px] font-semibold text-foreground">{lesson.title}</span>
-                  <span className="num text-[11.5px] text-muted-foreground">
+                  <span className="num text-[12px] text-muted-foreground">
                     {exam.questionCount} أسئلة · {exam.durationMinutes} دقيقة
                   </span>
                 </span>
@@ -100,11 +100,11 @@ export default function ExamsPage() {
                 <summary className="flex cursor-pointer items-center gap-2 px-4 py-3 text-[14px] font-semibold text-foreground">
                   <span className="num text-[12px] text-muted-foreground">{String(lesson.order).padStart(2, '0')}</span>
                   {lesson.title}
-                  <span className="num ms-auto text-[11.5px] font-normal text-muted-foreground">
+                  <span className="num ms-auto text-[12px] font-normal text-muted-foreground">
                     {sections.length} اختبارات
                   </span>
                 </summary>
-                <div className="grid gap-1.5 border-t border-border bg-[#fcfbf6] p-3 sm:grid-cols-2">
+                <div className="grid gap-1.5 border-t border-border bg-[#fafbf6] p-3 sm:grid-cols-2">
                   {sections.map(({ section, exam }) => (
                     <Link
                       key={section.sectionId}
@@ -112,7 +112,7 @@ export default function ExamsPage() {
                       className="flex items-center justify-between gap-2 rounded-xl border border-border bg-card px-3 py-2 text-[12.5px] font-semibold text-[#3d4b47] transition-colors hover:border-border-strong"
                     >
                       <span className="truncate">{section.title}</span>
-                      <span className="num shrink-0 text-[11px] text-muted-foreground">{exam!.questionCount} أسئلة</span>
+                      <span className="num shrink-0 text-[12px] text-muted-foreground">{exam!.questionCount} أسئلة</span>
                     </Link>
                   ))}
                 </div>

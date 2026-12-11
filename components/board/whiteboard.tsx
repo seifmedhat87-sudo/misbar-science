@@ -12,6 +12,8 @@ import {
   Sparkles,
   Volume2,
   VolumeX,
+  Maximize2,
+  X,
 } from 'lucide-react'
 import type { BoardEvent, Question, WhiteboardScript } from '@/lib/content'
 import { asset } from '@/lib/assets'
@@ -43,6 +45,7 @@ export function Whiteboard({ script, duration, boardQuestions, completed, onComp
   const [started, setStarted] = useState(false)
   const [audioFailed, setAudioFailed] = useState(false)
   const [pauseAt, setPauseAt] = useState<{ index: number; event: BoardEvent } | null>(null)
+  const [full, setFull] = useState(false)
 
   const events = script.timeline
 
@@ -58,7 +61,7 @@ export function Whiteboard({ script, duration, boardQuestions, completed, onComp
         height: 38,
         waveColor: '#c8d4cf',
         progressColor: '#0e5e54',
-        cursorColor: '#b9622f',
+        cursorColor: '#a85420',
         cursorWidth: 2,
         barWidth: 2,
         barGap: 3,
@@ -275,7 +278,7 @@ export function Whiteboard({ script, duration, boardQuestions, completed, onComp
         </div>
 
         {/* caption */}
-        <div className="flex min-h-[54px] items-start gap-2.5 border-t border-border bg-[#fcfbf6] px-4 py-3">
+        <div className="flex min-h-[54px] items-start gap-2.5 border-t border-border bg-[#fafbf6] px-4 py-3">
           <Sparkles className="mt-1 h-4 w-4 shrink-0 text-accent" />
           <p key={caption} className="animate-fade-up text-[13.5px] leading-6 text-[#4a5a56]">
             {caption || 'ابدأ التشغيل ليظهر الشرح خطوة بخطوة على السبورة.'}
@@ -323,7 +326,7 @@ export function Whiteboard({ script, duration, boardQuestions, completed, onComp
             {clock(time)} / {clock(duration)}
           </span>
           <Button type="button" size="icon-sm" variant="ghost" onClick={cycleSpeed} aria-label="سرعة التشغيل" className="shrink-0">
-            <span className="flex items-center gap-0.5 text-[11px] font-bold">
+            <span className="flex items-center gap-0.5 text-[12px] font-bold">
               <Gauge className="h-3.5 w-3.5" />
               {speed}×
             </span>
@@ -331,14 +334,55 @@ export function Whiteboard({ script, duration, boardQuestions, completed, onComp
           <Button type="button" size="icon-sm" variant="ghost" onClick={toggleMute} aria-label="الصوت" className="shrink-0">
             {muted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
           </Button>
+          <Button type="button" size="icon-sm" variant="ghost" onClick={() => setFull(true)} aria-label="تكبير اللوحة" className="shrink-0">
+            <Maximize2 className="h-4 w-4" />
+          </Button>
         </div>
         <div className="mt-2 h-1 overflow-hidden rounded-full bg-muted sm:hidden">
           <div className="h-full rounded-full bg-primary transition-[width] duration-150" style={{ width: `${progress}%` }} />
         </div>
       </div>
 
+      {full ? (
+        <div className="fixed inset-0 z-[60] flex flex-col bg-[#0b1f1d]/95 p-2 sm:p-6">
+          <div className="flex items-center justify-between gap-2 pb-2">
+            <p className="min-w-0 flex-1 truncate text-[13px] font-bold text-white/90">{script.title}</p>
+            <button
+              type="button"
+              onClick={() => setFull(false)}
+              className="flex shrink-0 items-center gap-1 rounded-full bg-white/10 px-3 py-1.5 text-[12px] font-bold text-white"
+            >
+              <X className="h-3.5 w-3.5" /> إغلاق
+            </button>
+          </div>
+          <div className="relative flex-1 overflow-hidden">
+            <div className="board-paper absolute left-1/2 top-1/2 h-[100vw] w-[100vh] -translate-x-1/2 -translate-y-1/2 rotate-90 overflow-hidden rounded-xl sm:h-full sm:w-full sm:translate-x-0 sm:translate-y-0 sm:rotate-0">
+              <BoardCanvas events={events} time={time} />
+            </div>
+          </div>
+          <div className="mt-2 flex items-center gap-2">
+            <Button type="button" size="icon" onClick={toggle} aria-label="تشغيل" className="h-9 w-9 shrink-0">
+              {playing ? <Pause className="h-4 w-4 fill-current" /> : <Play className="ms-0.5 h-4 w-4 fill-current" />}
+            </Button>
+            <input
+              type="range"
+              className="scrub min-w-0 flex-1"
+              min={0}
+              max={Math.max(1, duration)}
+              step={0.1}
+              value={time}
+              onChange={(e) => seek(Number(e.target.value))}
+              aria-label="موضع التشغيل"
+            />
+            <span className="num shrink-0 text-[12px] font-semibold text-white/80">
+              {clock(time)} / {clock(duration)}
+            </span>
+          </div>
+        </div>
+      ) : null}
+
       {onComplete ? (
-        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border bg-[#fcfbf6] px-4 py-3">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border bg-[#fafbf6] px-4 py-3">
           <p className="text-[12.5px] text-muted-foreground">
             شاهدت المقطع؟ علّم القسم كمكتمل لتتابع تقدمك في الوحدة.
           </p>

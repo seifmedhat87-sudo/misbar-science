@@ -28,7 +28,7 @@ export function LessonTabs({
         </TabsTrigger>
         <TabsTrigger value="practice">
           <Brain className="h-4 w-4" /> التمارين
-          <span className="num rounded-full bg-black/5 px-1.5 text-[11px]">{practiceCount}</span>
+          <span className="num rounded-full bg-black/5 px-1.5 text-[12px]">{practiceCount}</span>
         </TabsTrigger>
         <TabsTrigger value="summary">
           <Sparkles className="h-4 w-4" /> الملخص

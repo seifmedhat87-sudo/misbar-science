@@ -3,18 +3,18 @@
 @tailwind utilities;
 
 :root {
-  --background: #f6f3ea;
+  --background: #f2f4ee;
   --foreground: #101c1b;
   --card: #ffffff;
-  --card-2: #fcfbf6;
-  --muted: #f0ecdf;
-  --muted-foreground: #6b7a76;
-  --border: #e4decd;
-  --border-strong: #d2cab6;
+  --card-2: #fafbf6;
+  --muted: #e9ece2;
+  --muted-foreground: #55635f;
+  --border: #dde2d5;
+  --border-strong: #c9d0c0;
   --primary: #0e5e54;
   --primary-foreground: #f7fbfa;
   --primary-soft: #e3efeb;
-  --accent: #b9622f;
+  --accent: #a85420;
   --accent-soft: #f8ebe1;
   --gold: #c0902f;
   --ok: #2f7d5c;
@@ -89,7 +89,7 @@ h1, h2, h3, h4 {
 
 .eyebrow {
   font-size: 12.5px;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.03em;
   color: var(--muted-foreground);
   font-weight: 600;
 }

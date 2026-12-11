@@ -94,7 +94,7 @@ export function ExamResult({
                 الزمن <span className="num">{clock(elapsed)}</span>
               </Badge>
             </div>
-            <p className="mt-3 text-[11.5px] leading-6 text-muted-foreground">
+            <p className="mt-3 text-[12px] leading-6 text-muted-foreground">
               النتيجة محسوبة على <span className="num">{objective.length}</span> سؤالًا موضوعيًا من أصل{' '}
               <span className="num">{questions.length}</span>. الأسئلة المقالية تُقيَّم بمراجعتك للنموذج أدناه.
             </p>
@@ -102,7 +102,7 @@ export function ExamResult({
         </div>
 
         {bySkill.length > 1 ? (
-          <div className="grid gap-3 border-t border-border bg-[#fcfbf6] p-5 sm:grid-cols-2 sm:p-6">
+          <div className="grid gap-3 border-t border-border bg-[#fafbf6] p-5 sm:grid-cols-2 sm:p-6">
             {bySkill.map(([skill, s]) => (
               <div key={skill}>
                 <div className="flex items-center justify-between text-[12.5px]">
@@ -161,7 +161,7 @@ export function ExamResult({
               >
                 <span
                   className={cn(
-                    'num mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[11.5px] font-bold',
+                    'num mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[12px] font-bold',
                     obj && verdict === 'correct' && 'bg-[#e6f2ec] text-ok',
                     obj && verdict === 'wrong' && g.response && 'bg-[#fbeae6] text-err',
                     (!g.response || !obj) && 'bg-muted text-muted-foreground',
@@ -187,7 +187,7 @@ export function ExamResult({
               </button>
 
               {expanded ? (
-                <div className="border-t border-border bg-[#fcfbf6] p-3.5 text-[13px] leading-7 sm:p-4">
+                <div className="border-t border-border bg-[#fafbf6] p-3.5 text-[13px] leading-7 sm:p-4">
                   {g.response ? (
                     <p className="text-[#3d4b47]">
                       <span className="font-bold text-foreground">إجابتك: </span>
@@ -214,7 +214,7 @@ export function ExamResult({
                           type="button"
                           onClick={() => setSelfGrade((s) => ({ ...s, [g.q.id]: v }))}
                           className={cn(
-                            'rounded-full border px-2.5 py-1 text-[11.5px] font-semibold transition-colors',
+                            'rounded-full border px-2.5 py-1 text-[12px] font-semibold transition-colors',
                             sg === v
                               ? 'border-primary bg-primary text-primary-foreground'
                               : 'border-border bg-card text-muted-foreground hover:border-border-strong',
@@ -225,7 +225,7 @@ export function ExamResult({
                       ))}
                     </div>
                   ) : null}
-                  <p className="num mt-2 text-[11px] text-muted-foreground">المصدر: ص{g.q.pageRef}</p>
+                  <p className="num mt-2 text-[12px] text-muted-foreground">المصدر: ص{g.q.pageRef}</p>
                 </div>
               ) : null}
             </div>
@@ -259,7 +259,7 @@ function ScoreRing({ value }: { value: number }) {
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center">
         <span className="num font-display text-[27px] font-extrabold leading-none text-foreground">{value}%</span>
-        <span className="mt-1 text-[10.5px] font-semibold text-muted-foreground">النتيجة</span>
+        <span className="mt-1 text-[12px] font-semibold text-muted-foreground">النتيجة</span>
       </div>
     </div>
   )

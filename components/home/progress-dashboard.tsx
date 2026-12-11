@@ -34,7 +34,7 @@ export function ProgressDashboard({
           <p className="text-[12px] font-semibold text-muted-foreground">إنجاز الوحدة</p>
           <p className="num mt-1 font-display text-[30px] font-extrabold leading-none text-primary">{overall.pct}%</p>
           <Progress value={overall.pct} className="mt-3" />
-          <p className="num mt-2 text-[11.5px] text-muted-foreground">
+          <p className="num mt-2 text-[12px] text-muted-foreground">
             {overall.done} من {overall.total} قسمًا
           </p>
         </div>
@@ -55,12 +55,12 @@ export function ProgressDashboard({
               )
             })}
           </div>
-          <p className="mt-2 text-[11.5px] text-muted-foreground">شريط لكل درس بالترتيب</p>
+          <p className="mt-2 text-[12px] text-muted-foreground">شريط لكل درس بالترتيب</p>
         </div>
         <div className="surface p-5">
           <p className="text-[12px] font-semibold text-muted-foreground">اختبارات أُنجزت</p>
           <p className="num mt-1 font-display text-[30px] font-extrabold leading-none text-foreground">{attempts.length}</p>
-          <p className="mt-3 flex items-center gap-1.5 text-[11.5px] text-muted-foreground">
+          <p className="mt-3 flex items-center gap-1.5 text-[12px] text-muted-foreground">
             <Trophy className="h-3.5 w-3.5 text-gold" />
             {attempts.length ? `أفضل نتيجة ${Math.max(...attempts.map((a) => (a.total ? Math.round((a.score / a.total) * 100) : 0)))}%` : 'لم تُنجز اختبارًا بعد'}
           </p>
@@ -89,7 +89,7 @@ export function ProgressDashboard({
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-[13.5px] font-semibold text-foreground">{lesson.title}</span>
-                  <span className="num text-[11px] text-muted-foreground">
+                  <span className="num text-[12px] text-muted-foreground">
                     {c.done}/{c.total} أقسام
                   </span>
                 </span>
@@ -129,7 +129,7 @@ export function ProgressDashboard({
                   <Badge variant={p >= 75 ? 'ok' : p >= 50 ? 'gold' : 'err'}>
                     <span className="num">{p}%</span>
                   </Badge>
-                  <span className="num hidden text-[11px] text-muted-foreground sm:inline">
+                  <span className="num hidden text-[12px] text-muted-foreground sm:inline">
                     {new Date(a.at).toLocaleDateString('ar-EG', { day: 'numeric', month: 'short' })}
                   </span>
                 </div>

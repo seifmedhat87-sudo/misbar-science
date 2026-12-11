@@ -23,7 +23,7 @@ export function Logo({ compact = false }: { compact?: boolean }) {
       <span className="flex flex-col leading-none">
         <span className="font-display text-[19px] font-extrabold tracking-tight text-foreground">مِسبار</span>
         {!compact && (
-          <span className="mt-1 text-[11.5px] font-semibold tracking-wide text-muted-foreground">
+          <span className="mt-1 text-[12px] font-semibold tracking-wide text-muted-foreground">
             العلوم المتكاملة
           </span>
         )}
