@@ -1,8 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="صورة مطبوعة لكائن بحري، والتعليق المطبوع «المحار ذو هيكل خارجي» لا يطابق ما تظهره الصورة (حوض أسماك بفقاعات هواء).">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="حوض أسماك بفقاعات هواء متصاعدة وأسماك تسبح فيه.">
 <rect width="560" height="380" fill="#ffffff"/>
-<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">صورة مطبوعة لكائن بحري، والتعليق المطبوع «المحار ذو هيكل</text>
-<text x="536" y="40" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">خارجي» لا يطابق ما تظهره الصورة (حوض أسماك بفقاعات هواء).</text>
-<rect x="80" y="120" width="400" height="120" rx="12" fill="#F59E0B" opacity="0.12" stroke="#F59E0B" stroke-width="2"/>
-<text x="280" y="170" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">المحار ذو هيكل خارجي</text>
-<text x="280" y="210" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">التعليق لا يطابق الصورة</text>
+<rect x="70" y="80" width="420" height="210" rx="10" fill="#E0F2FE" stroke="#0369A1" stroke-width="2.5"/>
+<rect x="70" y="80" width="420" height="40" fill="#7DD3FC" opacity="0.5"/>
+<circle cx="150" cy="230" r="6" fill="#ffffff" stroke="#0369A1" stroke-width="1.5"/>
+<circle cx="162" cy="196" r="5" fill="#ffffff" stroke="#0369A1" stroke-width="1.5"/>
+<circle cx="172" cy="166" r="4" fill="#ffffff" stroke="#0369A1" stroke-width="1.5"/>
+<circle cx="180" cy="140" r="3" fill="#ffffff" stroke="#0369A1" stroke-width="1.5"/>
+<ellipse cx="330" cy="200" rx="52" ry="20" fill="#F59E0B" opacity="0.35" stroke="#B45309" stroke-width="2"/>
+<path d="M278 200 L246 180 L252 200 L246 220 Z" fill="#F59E0B" opacity="0.35" stroke="#B45309" stroke-width="2"/>
+<circle cx="360" cy="194" r="3" fill="#0f172a"/>
+<ellipse cx="390" cy="250" rx="40" ry="16" fill="#F59E0B" opacity="0.25" stroke="#B45309" stroke-width="2"/>
+<path d="M350 250 L326 234 L330 250 L326 266 Z" fill="#F59E0B" opacity="0.25" stroke="#B45309" stroke-width="2"/>
+<text x="280" y="330" direction="rtl" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">المحار ذو هيكل خارجي</text>
 </svg>
