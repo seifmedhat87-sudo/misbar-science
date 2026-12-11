@@ -10,10 +10,9 @@
 <path d="M404 140 L404 112 M404 112 L398 120 M404 112 L410 120" stroke="#0369A1" stroke-width="1.8" fill="none"/>
 <path d="M424 148 L438 122 M438 122 L432 130 M438 122 L444 128" stroke="#0369A1" stroke-width="1.8" fill="none"/>
 <text x="396" y="70" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">رطوبة منخفضة</text>
-<circle cx="282" cy="214" r="3.2" fill="#0369A1"/><circle cx="304" cy="206" r="3.2" fill="#0369A1"/><circle cx="322" cy="220" r="3.2" fill="#0369A1"/><path d="M300 244 L302 214" stroke="#B45309" stroke-width="1.6" fill="none"/><text x="300" y="262" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">جزيئات بخار الماء في الهواء</text>
+<circle cx="282" cy="214" r="3.2" fill="#0369A1"/><circle cx="304" cy="206" r="3.2" fill="#0369A1"/><circle cx="322" cy="220" r="3.2" fill="#0369A1"/><path d="M300 244 L303 208" stroke="#B45309" stroke-width="1.6" fill="none"/><text x="300" y="262" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">جزيئات بخار الماء في الهواء</text>
 <rect x="210" y="270" width="140" height="76" rx="10" fill="#F0FDF4" stroke="#15803D" stroke-width="1.6"/>
 <path d="M232 346 C232 316 250 296 280 296 C310 296 328 316 328 346" fill="none" stroke="#15803D" stroke-width="2"/>
 <path d="M258 340 C258 320 268 308 280 308 C292 308 302 320 302 340" fill="#86EFAC" stroke="#15803D" stroke-width="1.6"/>
 <path d="M280 300 L280 268" stroke="#0369A1" stroke-width="1.8"/>
-<text x="280" y="262" direction="ltr" font-family="Cairo, sans-serif" font-size="12" fill="#0369A1" text-anchor="middle">H2O</text>
 </svg>

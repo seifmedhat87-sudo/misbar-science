@@ -8,12 +8,12 @@
 <path d="M352 168 L352 232 M344 176 L344 224" stroke="#0369A1" stroke-width="1.6"/>
 <circle cx="392" cy="188" r="4" fill="#0f172a"/>
 <text x="540" y="70" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الشكل الانسيابي</text>
-<path d="M448 76 L370 146" stroke="#B45309" stroke-width="1.8" fill="none"/>
-<circle cx="368" cy="148" r="3" fill="#B45309"/>
+<path d="M448 76 L372 162" stroke="#B45309" stroke-width="1.8" fill="none"/>
+<circle cx="370" cy="164" r="3" fill="#B45309"/>
 <text x="540" y="268" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الخياشيم</text>
-<path d="M452 262 L364 206" stroke="#B45309" stroke-width="1.8" fill="none"/>
+<path d="M462 262 L364 206" stroke="#B45309" stroke-width="1.8" fill="none"/>
 <circle cx="362" cy="204" r="3" fill="#B45309"/>
 <text x="150" y="330" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الزعانف</text>
-<path d="M118 318 L104 244" stroke="#B45309" stroke-width="1.8" fill="none"/>
-<circle cx="103" cy="241" r="3" fill="#B45309"/>
+<path d="M116.2 308.7 L104 232" stroke="#B45309" stroke-width="1.8" fill="none"/>
+<circle cx="103" cy="232" r="3" fill="#B45309"/>
 </svg>

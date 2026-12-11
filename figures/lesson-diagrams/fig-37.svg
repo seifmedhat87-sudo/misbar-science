@@ -13,11 +13,11 @@
 <ellipse cx="456" cy="188" rx="6" ry="9" fill="#86EFAC" stroke="#15803D" stroke-width="1.4"/>
 <circle cx="452" cy="146" r="5" fill="#ffffff" stroke="#B45309" stroke-width="2"/>
 <text x="110" y="84" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">فجوة منقبضة</text>
-<path d="M122 90 L128 182" stroke="#B45309" stroke-width="1.6" fill="none"/>
+<path d="M122.4 95.5 L128 182" stroke="#B45309" stroke-width="1.6" fill="none"/>
 <text x="280" y="84" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">فجوة منقبضة</text>
-<path d="M280 90 L280 126" stroke="#B45309" stroke-width="1.6" fill="none"/>
+<path d="M280.0 95.0 L280 126" stroke="#B45309" stroke-width="1.6" fill="none"/>
 <text x="452" y="84" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">فجوة منقبضة</text>
-<path d="M452 90 L452 138" stroke="#B45309" stroke-width="1.6" fill="none"/>
+<path d="M452.0 95.0 L452 138" stroke="#B45309" stroke-width="1.6" fill="none"/>
 <text x="110" y="288" direction="rtl" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">أميبا</text>
 <text x="280" y="288" direction="rtl" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">براميسيوم</text>
 <text x="452" y="288" direction="rtl" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">يوجلينا</text>

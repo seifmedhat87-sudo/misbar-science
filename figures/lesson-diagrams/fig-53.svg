@@ -8,9 +8,9 @@
 <path d="M150 196 C230 190 330 190 440 198" fill="none" stroke="#0369A1" stroke-width="1.6" stroke-dasharray="6 5"/>
 <circle cx="458" cy="194" r="3.4" fill="#0f172a"/>
 <text x="540" y="66" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الهيكل الغضروفي</text>
-<path d="M470 72 L392 150" stroke="#B45309" stroke-width="1.8" fill="none"/>
-<circle cx="390" cy="152" r="3" fill="#B45309"/>
+<path d="M466.9 77.1 L398 190" stroke="#B45309" stroke-width="1.8" fill="none"/>
+<circle cx="396" cy="192" r="3" fill="#B45309"/>
 <text x="540" y="300" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الخياشيم</text>
-<path d="M452 294 L430 228" stroke="#B45309" stroke-width="1.8" fill="none"/>
-<circle cx="429" cy="225" r="3" fill="#B45309"/>
+<path d="M452 294 L416 202" stroke="#B45309" stroke-width="1.8" fill="none"/>
+<circle cx="414" cy="200" r="3" fill="#B45309"/>
 </svg>
