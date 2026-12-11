@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="رسم يوضح طبقات الغلاف الجوي مرتّبة من سطح الأرض إلى الخارج: التروبوسفير ثم الستراتوسفير ثم الميزوسفير ثم الثرموسفير ثم الأكسوسفير."><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker></defs>
+<rect width="560" height="380" fill="white"/>
+<text x="536" y="24" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">رسم يوضح طبقات الغلاف الجوي مرتّبة من سطح الأرض إلى</text>
+<text x="536" y="43" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">الخارج: التروبوسفير ثم الستراتوسفير ثم الميزوسفير ثم</text>
+<text x="536" y="62" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">الثرموسفير ثم الأكسوسفير.</text>
+<line x1="16" y1="68" x2="544" y2="68" stroke="#e2e8f0"/>
+<rect x="70" y="92" width="420" height="46" rx="6" fill="#1E40AF" opacity="0.14" stroke="#1E40AF" stroke-width="1.6"/>
+<text x="280" y="119.0" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">التروبوسفير</text>
+<rect x="70" y="146" width="420" height="46" rx="6" fill="#F59E0B" opacity="0.14" stroke="#F59E0B" stroke-width="1.6"/>
+<text x="280" y="173.0" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">الستراتوسفير</text>
+<rect x="70" y="200" width="420" height="46" rx="6" fill="#1E40AF" opacity="0.14" stroke="#1E40AF" stroke-width="1.6"/>
+<text x="280" y="227.0" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">الميزوسفير</text>
+<rect x="70" y="254" width="420" height="46" rx="6" fill="#F59E0B" opacity="0.14" stroke="#F59E0B" stroke-width="1.6"/>
+<text x="280" y="281.0" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">الثرموسفير</text>
+<rect x="70" y="308" width="420" height="46" rx="6" fill="#1E40AF" opacity="0.14" stroke="#1E40AF" stroke-width="1.6"/>
+<text x="280" y="335.0" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">الأكسوسفير</text>
+</svg>

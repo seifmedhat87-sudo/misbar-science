@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="أتوبيس ترددي أزرق في المدينة، ويوضح الشكل أن النقل العام يقلل من تلوث البيئة."><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker></defs>
+<rect width="560" height="380" fill="white"/>
+<text x="536" y="24" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">أتوبيس ترددي أزرق في المدينة، ويوضح الشكل أن النقل</text>
+<text x="536" y="43" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">العام يقلل من تلوث البيئة.</text>
+<line x1="16" y1="49" x2="544" y2="49" stroke="#e2e8f0"/>
+<rect x="110" y="150" width="340" height="112" rx="14" fill="#dbeafe" stroke="#1E40AF" stroke-width="2.5"/><rect x="126" y="166" width="60" height="40" rx="4" fill="white" stroke="#1E40AF" stroke-width="1.5"/><rect x="196" y="166" width="60" height="40" rx="4" fill="white" stroke="#1E40AF" stroke-width="1.5"/><rect x="266" y="166" width="60" height="40" rx="4" fill="white" stroke="#1E40AF" stroke-width="1.5"/><rect x="336" y="166" width="98" height="40" rx="4" fill="white" stroke="#1E40AF" stroke-width="1.5"/><circle cx="168" cy="270" r="20" fill="#1f2937"/><circle cx="392" cy="270" r="20" fill="#1f2937"/><line x1="80" y1="292" x2="480" y2="292" stroke="#e2e8f0" stroke-width="2"/>
+<text x="280" y="104" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="middle">أتوبيس ترددي</text>
+<text x="280" y="318" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">تقليل عوادم السيارات</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="رسم يوضح مكونات الدم: البلازما وخلايا الدم الحمراء وخلايا الدم البيضاء والصفائح الدموية."><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker></defs>
+<rect width="560" height="380" fill="white"/>
+<text x="536" y="24" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">رسم يوضح مكونات الدم: البلازما وخلايا الدم الحمراء</text>
+<text x="536" y="43" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">وخلايا الدم البيضاء والصفائح الدموية.</text>
+<line x1="16" y1="49" x2="544" y2="49" stroke="#e2e8f0"/>
+<rect x="60" y="108" width="98" height="150" rx="8" fill="#f8fafc" stroke="#1E40AF" stroke-width="2"/>
+<circle cx="109" cy="183" r="26" fill="none" stroke="#F59E0B" stroke-width="2"/>
+<path d="M83,183 h52" stroke="#F59E0B" stroke-width="2"/>
+<text x="109" y="282" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">البلازما</text>
+<rect x="170" y="108" width="98" height="150" rx="8" fill="#f8fafc" stroke="#1E40AF" stroke-width="2"/>
+<circle cx="219" cy="183" r="26" fill="none" stroke="#F59E0B" stroke-width="2"/>
+<path d="M193,183 h52" stroke="#F59E0B" stroke-width="2"/>
+<text x="219" y="282" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">خلايا الدم الحمراء</text>
+<rect x="280" y="108" width="98" height="150" rx="8" fill="#f8fafc" stroke="#1E40AF" stroke-width="2"/>
+<circle cx="329" cy="183" r="26" fill="none" stroke="#F59E0B" stroke-width="2"/>
+<path d="M303,183 h52" stroke="#F59E0B" stroke-width="2"/>
+<text x="329" y="282" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">خلايا الدم البيضاء</text>
+<rect x="390" y="108" width="98" height="150" rx="8" fill="#f8fafc" stroke="#1E40AF" stroke-width="2"/>
+<circle cx="439" cy="183" r="26" fill="none" stroke="#F59E0B" stroke-width="2"/>
+<path d="M413,183 h52" stroke="#F59E0B" stroke-width="2"/>
+<text x="439" y="282" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">الصفائح الدموية</text>
+</svg>

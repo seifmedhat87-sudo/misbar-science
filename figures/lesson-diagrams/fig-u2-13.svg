@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="شريط طيفي يوضح نطاقات الأشعة فوق البنفسجية الثلاثة بأطوالها الموجية: UVC من 100 إلى 280 nm وUVB من 280 إلى 315 nm وUVA من 315 إلى 400 nm، ويليه الضوء المرئي من 400 إلى 700 nm."><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker></defs>
+<rect width="560" height="380" fill="white"/>
+<text x="536" y="24" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">شريط طيفي يوضح نطاقات الأشعة فوق البنفسجية الثلاثة</text>
+<text x="536" y="43" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">بأطوالها الموجية: UVC من 100 إلى 280 nm وUVB من 280</text>
+<text x="536" y="62" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">إلى 315 nm وUVA من 315 إلى 400 nm، ويليه الضوء</text>
+<line x1="16" y1="68" x2="544" y2="68" stroke="#e2e8f0"/>
+<rect x="60" y="118" width="88" height="86" fill="#7c3aed" opacity="0.72"/>
+<text x="145" y="226" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">UVC</text>
+<rect x="148" y="118" width="88" height="86" fill="#4f46e5" opacity="0.72"/>
+<text x="233" y="226" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">UVB</text>
+<rect x="236" y="118" width="88" height="86" fill="#2563eb" opacity="0.72"/>
+<text x="321" y="226" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">UVA</text>
+<rect x="324" y="118" width="88" height="86" fill="#0ea5e9" opacity="0.72"/>
+<text x="409" y="226" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">الضوء المرئي</text>
+<rect x="412" y="118" width="88" height="86" fill="#f59e0b" opacity="0.72"/>
+<text x="497" y="226" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">الأشعة تحت</text>
+<text x="497" y="242" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="11" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">الحمراء</text>
+<line x1="60" y1="292" x2="500" y2="292" stroke="#1E40AF" stroke-width="2" marker-end="url(#ar)"/>
+<text x="536" y="316" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#1E40AF" font-weight="normal" direction="rtl" text-anchor="start">الطول الموجي يتزايد</text>
+</svg>

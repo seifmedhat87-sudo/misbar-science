@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="مقاتل يرتدي قناع أكسجين عند الارتفاعات الكبيرة لأن كمية الأكسجين المتاحة تقل مع الارتفاع."><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker></defs>
+<rect width="560" height="380" fill="white"/>
+<text x="536" y="24" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">مقاتل يرتدي قناع أكسجين عند الارتفاعات الكبيرة لأن</text>
+<text x="536" y="43" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">كمية الأكسجين المتاحة تقل مع الارتفاع.</text>
+<line x1="16" y1="49" x2="544" y2="49" stroke="#e2e8f0"/>
+<circle cx="280" cy="180" r="62" fill="#fef3c7" stroke="#1E40AF" stroke-width="2.5"/><path d="M240,196 q40,-16 80,0 q0,34 -40,34 q-40,0 -40,-34 z" fill="#dbeafe" stroke="#1E40AF" stroke-width="2.5"/><path d="M320,208 q46,10 44,52" fill="none" stroke="#1E40AF" stroke-width="3"/><rect x="336" y="256" width="52" height="30" rx="6" fill="#bfdbfe" stroke="#1E40AF" stroke-width="2"/><circle cx="256" cy="158" r="5" fill="#0f172a"/><circle cx="304" cy="158" r="5" fill="#0f172a"/>
+<text x="280" y="104" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="middle">قناع الأكسجين</text>
+<text x="280" y="318" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">قلة الأكسجين في الارتفاعات العالية</text>
+</svg>

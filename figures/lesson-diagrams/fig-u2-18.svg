@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="ثلاثة مقاييس رأسية متجاورة لدرجة الحرارة: كلفن وسلزيوس وفهرنهايت، وعليها ثلاث نقاط متقابلة هي درجة غليان الماء ودرجة تجمد الجليد والصفر المطلق."><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker></defs>
+<rect width="560" height="380" fill="white"/>
+<text x="536" y="24" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">ثلاثة مقاييس رأسية متجاورة لدرجة الحرارة: كلفن</text>
+<text x="536" y="43" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">وسلزيوس وفهرنهايت، وعليها ثلاث نقاط متقابلة هي درجة</text>
+<text x="536" y="62" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">غليان الماء ودرجة تجمد الجليد والصفر المطلق.</text>
+<line x1="16" y1="68" x2="544" y2="68" stroke="#e2e8f0"/>
+<rect x="143" y="128" width="14" height="150" rx="6" fill="#dbeafe" stroke="#1E40AF" stroke-width="2"/>
+<text x="150" y="118" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="middle">كلفن</text>
+<line x1="138" y1="152" x2="162" y2="152" stroke="#F59E0B" stroke-width="2"/>
+<text x="172" y="156" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">373.16</text>
+<line x1="138" y1="198" x2="162" y2="198" stroke="#F59E0B" stroke-width="2"/>
+<text x="172" y="202" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">273.16</text>
+<line x1="138" y1="244" x2="162" y2="244" stroke="#F59E0B" stroke-width="2"/>
+<text x="172" y="248" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">0</text>
+<rect x="273" y="128" width="14" height="150" rx="6" fill="#dbeafe" stroke="#1E40AF" stroke-width="2"/>
+<text x="280" y="118" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="middle">سلزيوس</text>
+<line x1="268" y1="152" x2="292" y2="152" stroke="#F59E0B" stroke-width="2"/>
+<text x="302" y="156" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">100</text>
+<line x1="268" y1="198" x2="292" y2="198" stroke="#F59E0B" stroke-width="2"/>
+<text x="302" y="202" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">0</text>
+<line x1="268" y1="244" x2="292" y2="244" stroke="#F59E0B" stroke-width="2"/>
+<text x="302" y="248" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">−273.16</text>
+<rect x="403" y="128" width="14" height="150" rx="6" fill="#dbeafe" stroke="#1E40AF" stroke-width="2"/>
+<text x="410" y="118" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="middle">فهرنهايت</text>
+<line x1="398" y1="152" x2="422" y2="152" stroke="#F59E0B" stroke-width="2"/>
+<text x="432" y="156" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">212</text>
+<line x1="398" y1="198" x2="422" y2="198" stroke="#F59E0B" stroke-width="2"/>
+<text x="432" y="202" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">32</text>
+<line x1="398" y1="244" x2="422" y2="244" stroke="#F59E0B" stroke-width="2"/>
+<text x="432" y="248" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">−459.6</text>
+</svg>

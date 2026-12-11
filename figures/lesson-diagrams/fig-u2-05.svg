@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="منحنى يوضح انخفاض درجة الحرارة من 15°C عند سطح الأرض إلى −56.5°C عند ارتفاع 11000 متر، ويحدد موضع التروبوبوز عند حدود طبقة التروبوسفير."><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker></defs>
+<rect width="560" height="380" fill="white"/>
+<text x="536" y="24" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">منحنى يوضح انخفاض درجة الحرارة من 15°C عند سطح الأرض</text>
+<text x="536" y="43" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">إلى −56.5°C عند ارتفاع 11000 متر، ويحدد موضع</text>
+<text x="536" y="62" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">التروبوبوز عند حدود طبقة التروبوسفير.</text>
+<line x1="16" y1="68" x2="544" y2="68" stroke="#e2e8f0"/>
+<line x1="120" y1="292" x2="500" y2="292" stroke="#1E40AF" stroke-width="2"/>
+<line x1="120" y1="292" x2="120" y2="100" stroke="#1E40AF" stroke-width="2"/>
+<path d="M128,268 C210,246 280,170 492,140" fill="none" stroke="#F59E0B" stroke-width="3"/>
+<line x1="120" y1="254" x2="126" y2="254" stroke="#1E40AF" stroke-width="1"/>
+<line x1="120" y1="215" x2="126" y2="215" stroke="#1E40AF" stroke-width="1"/>
+<line x1="120" y1="177" x2="126" y2="177" stroke="#1E40AF" stroke-width="1"/>
+<line x1="120" y1="138" x2="126" y2="138" stroke="#1E40AF" stroke-width="1"/>
+<text x="500" y="318" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="start">درجة الحرارة °C</text>
+<text x="52" y="196.0" transform="rotate(-90 52 196)" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">الارتفاع km</text>
+<text x="280" y="342" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#1E40AF" font-weight="normal" direction="rtl" text-anchor="middle">من 15°C إلى −56.5°C عند 11 كم</text>
+</svg>

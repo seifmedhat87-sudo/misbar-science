@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fexams\u002F[examId]","\u002Flessons\u002F[lessonId]","\u002Funits\u002F[unitId]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="جهاز الهيجرو متر المستخدم لقياس نسبة الرطوبة في الهواء."><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker></defs>
+<rect width="560" height="380" fill="white"/>
+<text x="536" y="24" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">جهاز الهيجرو متر المستخدم لقياس نسبة الرطوبة في</text>
+<text x="536" y="43" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="start">الهواء.</text>
+<line x1="16" y1="49" x2="544" y2="49" stroke="#e2e8f0"/>
+<rect x="200" y="120" width="160" height="160" rx="12" fill="#f1f5f9" stroke="#1E40AF" stroke-width="2"/><circle cx="280" cy="186" r="48" fill="white" stroke="#F59E0B" stroke-width="2"/><line x1="280" y1="186" x2="312" y2="154" stroke="#0f172a" stroke-width="2"/><rect x="248" y="244" width="64" height="24" fill="#F59E0B" opacity="0.35"/>
+<text x="280" y="104" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="13" fill="#0f172a" font-weight="bold" direction="rtl" text-anchor="middle">الهيجرو متر</text>
+<text x="280" y="318" font-family="Cairo, Noto Naskh Arabic, sans-serif" font-size="12" fill="#0f172a" font-weight="normal" direction="rtl" text-anchor="middle">قياس نسبة الرطوبة</text>
+</svg>
